@@ -1,0 +1,529 @@
+/* =========================
+   MAIN PAGE
+========================= */
+
+.admin-tenants-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 32px;
+  background: #f4f7fb;
+  color: #172b4d;
+  box-sizing: border-box;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.tenants-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.page-breadcrumb {
+  color: #6b7a90;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.tenants-header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: #123f6b;
+}
+
+.tenants-header p {
+  margin: 8px 0 0;
+  color: #6b7a90;
+  font-size: 14px;
+}
+
+.tenant-total {
+  min-width: 145px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(20, 60, 100, 0.05);
+}
+
+.tenant-total span {
+  display: block;
+  font-size: 12px;
+  color: #718096;
+  margin-bottom: 4px;
+}
+
+.tenant-total strong {
+  font-size: 25px;
+  color: #123f6b;
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+
+.tenant-toolbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  margin-bottom: 20px;
+  background: #ffffff;
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.search-box {
+  flex: 1;
+  min-width: 250px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid #d7e0ea;
+  border-radius: 7px;
+  background: #ffffff;
+}
+
+.search-box span {
+  color: #718096;
+  font-size: 20px;
+}
+
+.search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #243b53;
+}
+
+.search-box input::placeholder {
+  color: #9aa8b8;
+}
+
+.filter-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-box label {
+  color: #596b80;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filter-box select {
+  height: 44px;
+  padding: 0 35px 0 12px;
+  border: 1px solid #d7e0ea;
+  border-radius: 7px;
+  background: white;
+  color: #243b53;
+  outline: none;
+  cursor: pointer;
+}
+
+.refresh-btn {
+  height: 44px;
+  padding: 0 18px;
+  border: 1px solid #123f6b;
+  border-radius: 7px;
+  background: #123f6b;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.refresh-btn:hover {
+  background: #0d3154;
+}
+
+/* =========================
+   TABLE CARD
+========================= */
+
+.tenant-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(20, 60, 100, 0.04);
+}
+
+.table-top {
+  padding: 20px 22px;
+  border-bottom: 1px solid #e6edf4;
+}
+
+.table-top h2 {
+  margin: 0;
+  color: #123f6b;
+  font-size: 18px;
+}
+
+.table-top p {
+  margin: 5px 0 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tenant-table {
+  width: 100%;
+  min-width: 1250px;
+  border-collapse: collapse;
+}
+
+.tenant-table th {
+  padding: 14px 16px;
+  background: #f7f9fc;
+  color: #536579;
+  border-bottom: 1px solid #dce5ef;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.tenant-table td {
+  padding: 16px;
+  border-bottom: 1px solid #edf1f5;
+  color: #334e68;
+  font-size: 13px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.tenant-table tbody tr {
+  transition: 0.15s ease;
+}
+
+.tenant-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.tenant-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.index-cell {
+  color: #8291a5 !important;
+  font-weight: 600;
+}
+
+/* =========================
+   TENANT INFO
+========================= */
+
+.tenant-info {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.tenant-avatar {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background: #e9f2fb;
+  color: #123f6b;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.tenant-info strong {
+  display: block;
+  color: #243b53;
+  font-size: 13px;
+}
+
+.tenant-info small {
+  display: block;
+  margin-top: 3px;
+  color: #8291a5;
+  font-size: 11px;
+}
+
+/* =========================
+   CODE
+========================= */
+
+.tenant-code {
+  display: inline-block;
+  padding: 5px 8px;
+  background: #f1f5f9;
+  border-radius: 5px;
+  color: #123f6b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================
+   TYPE
+========================= */
+
+.type-badge {
+  display: inline-block;
+  padding: 5px 9px;
+  border: 1px solid #dbe5ee;
+  border-radius: 5px;
+  background: #f8fafc;
+  color: #536579;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* =========================
+   EMAIL
+========================= */
+
+.email-text {
+  color: #52677d;
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status-active {
+  background: #e8f7ef;
+  color: #18794e;
+}
+
+.status-pending {
+  background: #fff6df;
+  color: #9a6700;
+}
+
+.status-deactive {
+  background: #fdecec;
+  color: #c0392b;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.action-buttons button {
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.action-active {
+  border: 1px solid #b8e4cc;
+  background: #effaf3;
+  color: #18794e;
+}
+
+.action-active:hover {
+  background: #dff5e8;
+}
+
+.action-pending {
+  border: 1px solid #f0d48a;
+  background: #fffaf0;
+  color: #9a6700;
+}
+
+.action-pending:hover {
+  background: #fff2cc;
+}
+
+.action-deactive {
+  border: 1px solid #efc2c0;
+  background: #fff4f3;
+  color: #c0392b;
+}
+
+.action-deactive:hover {
+  background: #fde5e3;
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.table-loading {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #718096;
+}
+
+.loader {
+  width: 34px;
+  height: 34px;
+  border: 3px solid #dce5ef;
+  border-top-color: #123f6b;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 12px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================
+   EMPTY
+========================= */
+
+.empty-state {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #718096;
+  text-align: center;
+}
+
+.empty-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  font-size: 24px;
+}
+
+.empty-state h3 {
+  margin: 0;
+  color: #334e68;
+  font-size: 17px;
+}
+
+.empty-state p {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .admin-tenants-page {
+    padding: 20px;
+  }
+
+  .tenants-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tenant-total {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .tenant-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .search-box {
+    width: 100%;
+    flex-basis: 100%;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .admin-tenants-page {
+    padding: 12px;
+  }
+
+  .tenants-header h1 {
+    font-size: 24px;
+  }
+
+  .tenants-header p {
+    line-height: 1.5;
+  }
+
+  .tenant-toolbar {
+    padding: 12px;
+  }
+
+  .filter-box {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .filter-box select {
+    flex: 1;
+  }
+
+  .refresh-btn {
+    width: 100%;
+  }
+
+  .table-top {
+    padding: 16px;
+  }
+
+}

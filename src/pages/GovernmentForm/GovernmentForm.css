@@ -1,0 +1,1045 @@
+/* =========================================
+   GOVERNMENT PORTAL - GLOBAL
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================
+   MAIN WRAPPER
+========================================= */
+
+.government-wrapper {
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #eef5fb;
+
+  color: #123f6b;
+
+  overflow: hidden;
+}
+
+/* =========================================
+   GOVERNMENT BRAND
+========================================= */
+
+.government-brand {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+}
+
+.government-emblem {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+
+  border-radius: 50%;
+
+  padding: 7px;
+
+  flex-shrink: 0;
+
+  overflow: hidden;
+}
+
+
+/* Government Emblem Image */
+
+.government-emblem img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: contain;
+}
+
+
+/* =========================================
+   GOVERNMENT HEADER
+========================================= */
+
+.government-header {
+  width: 100%;
+
+  height: 82px;
+  min-height: 82px;
+
+  padding: 0 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #123f6b;
+
+  border-bottom: 4px solid #2b78c5;
+
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================
+   GOVERNMENT BRAND
+========================================= */
+
+.government-brand {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+}
+
+.government-emblem {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 30px;
+
+  background: #ffffff;
+
+  border-radius: 50%;
+
+  flex-shrink: 0;
+}
+
+.brand-content h1 {
+  margin: 0;
+
+  font-size: 25px;
+
+  line-height: 1.1;
+
+  color: #ffffff;
+
+  letter-spacing: 0.5px;
+}
+
+.brand-content p {
+  margin: 4px 0 0;
+
+  font-size: 12px;
+
+  color: #d9e8f5;
+
+  letter-spacing: 0.3px;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.government-nav {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+.government-nav a {
+  padding: 10px 16px;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  border-radius: 6px;
+
+  transition: 0.2s ease;
+}
+
+.government-nav a:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.government-nav a.active {
+  background: #ffffff;
+
+  color: #123f6b;
+
+  font-weight: 600;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.government-page {
+  flex: 1;
+
+  min-height: 0;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 70px;
+
+  padding: 25px 30px;
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   LEFT GOVERNMENT INFORMATION
+========================================= */
+
+.government-info {
+  width: 360px;
+
+  text-align: center;
+
+  color: #174a7c;
+
+  flex-shrink: 0;
+}
+
+.government-icon {
+  width: 110px;
+  height: 110px;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 58px;
+
+  background: #e3edf7;
+
+  border: 1px solid #d1e0ef;
+
+  border-radius: 18px;
+}
+
+.government-info h2 {
+  margin: 0 0 15px;
+
+  font-size: 32px;
+
+  line-height: 1.2;
+
+  color: #174a7c;
+}
+
+.government-info p {
+  margin: 0 auto 20px;
+
+  max-width: 330px;
+
+  font-size: 16px;
+
+  line-height: 1.6;
+
+  color: #55718d;
+}
+
+.government-features {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: #4d78a0;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   REGISTRATION FORM CARD
+========================================= */
+
+.government-form-card {
+  width: 100%;
+
+  max-width: 650px;
+
+  padding: 32px 38px;
+
+  background: #ffffff;
+
+  border: 1px solid #d7e4ef;
+
+  border-radius: 16px;
+
+  box-shadow: 0 12px 35px rgba(30, 70, 110, 0.08);
+
+  flex-shrink: 1;
+}
+
+
+/* =========================================
+   FORM HEADER
+========================================= */
+
+.form-header {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  margin-bottom: 28px;
+}
+
+.form-icon {
+  width: 62px;
+  height: 62px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  font-size: 30px;
+
+  background: #2b78c5;
+
+  border-radius: 50%;
+}
+
+.form-header h2 {
+  margin: 0 0 5px;
+
+  font-size: 29px;
+
+  color: #123f6b;
+}
+
+.form-header p {
+  margin: 0;
+
+  font-size: 15px;
+
+  color: #6c8297;
+}
+
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  color: #143f67;
+}
+
+.form-group label span {
+  color: #d93025;
+}
+
+
+/* =========================================
+   INPUT + SELECT
+========================================= */
+
+.form-group input,
+.form-group select {
+  width: 100%;
+
+  height: 53px;
+
+  padding: 0 17px;
+
+  font-size: 16px;
+
+  color: #173f63;
+
+  background: #ffffff;
+
+  border: 1px solid #bfd3e6;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  transition: 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #91a3b4;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2b78c5;
+
+  box-shadow: 0 0 0 3px rgba(43, 120, 197, 0.12);
+}
+
+.form-group select {
+  cursor: pointer;
+
+  appearance: auto;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.error-message {
+  margin: 7px 0 0;
+
+  font-size: 14px;
+
+  color: #d93025;
+
+}
+
+/* =========================================
+   API ERROR MESSAGE
+========================================= */
+
+.api-error-message {
+  margin-bottom: 20px;
+  padding: 12px 15px;
+
+  border: 1px solid #f0b8b8;
+  border-radius: 8px;
+
+  background: #fff4f4;
+
+  color: #c62828;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   REGISTER BUTTON
+========================================= */
+
+.register-button {
+  width: 100%;
+
+  height: 55px;
+
+  margin-top: 5px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #287bc7;
+
+  color: #ffffff;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.register-button:hover {
+  background: #1f69ad;
+}
+
+.register-button:active {
+  transform: translateY(1px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.government-footer {
+  width: 100%;
+
+  height: 65px;
+  min-height: 65px;
+
+  padding: 15px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #123f6b;
+
+  color: #d9e8f5;
+
+  font-size: 13px;
+
+  flex-shrink: 0;
+}
+
+.government-footer p {
+  margin: 0;
+}
+
+.government-footer div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+
+  .government-header {
+    padding: 0 30px;
+  }
+
+  .government-page {
+    gap: 35px;
+
+    padding: 20px;
+  }
+
+  .government-info {
+    width: 300px;
+  }
+
+  .government-form-card {
+    max-width: 580px;
+
+    padding: 28px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 800px) {
+
+  /*
+     Mobile screen is smaller,
+     so allow the main area to scroll.
+  */
+
+  html,
+  body,
+  #root {
+    overflow: auto;
+  }
+
+  .government-wrapper {
+    height: auto;
+
+    min-height: 100vh;
+
+    overflow: visible;
+  }
+
+  .government-header {
+    height: auto;
+    min-height: 80px;
+
+    padding: 15px 20px;
+
+    flex-direction: column;
+
+    gap: 12px;
+  }
+
+  .government-nav {
+    width: 100%;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+  }
+
+  .government-page {
+    flex-direction: column;
+
+    gap: 30px;
+
+    padding: 35px 20px;
+
+    overflow: visible;
+  }
+
+  .government-info {
+    width: 100%;
+  }
+
+  .government-form-card {
+    max-width: 650px;
+
+    width: 100%;
+  }
+
+  .government-footer {
+    height: auto;
+    min-height: 70px;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    text-align: center;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+  .government-header {
+    padding: 15px;
+  }
+
+  .government-brand {
+    gap: 10px;
+  }
+
+  .government-emblem {
+    width: 45px;
+    height: 45px;
+
+    font-size: 25px;
+  }
+
+  .brand-content h1 {
+    font-size: 22px;
+  }
+
+  .brand-content p {
+    font-size: 11px;
+  }
+
+  .government-nav a {
+    padding: 8px 10px;
+
+    font-size: 12px;
+  }
+
+  .government-page {
+    padding: 30px 15px;
+  }
+
+  .government-info h2 {
+    font-size: 28px;
+  }
+
+  .government-info p {
+    font-size: 15px;
+  }
+
+  .government-form-card {
+    padding: 25px 20px;
+  }
+
+  .form-header {
+    gap: 12px;
+
+    margin-bottom: 25px;
+  }
+
+  .form-icon {
+    width: 52px;
+    height: 52px;
+
+    font-size: 25px;
+  }
+
+  .form-header h2 {
+    font-size: 23px;
+  }
+
+  .form-header p {
+    font-size: 13px;
+  }
+
+  .form-group input,
+  .form-group select {
+    height: 50px;
+  }
+
+  .register-button {
+    height: 52px;
+  }
+
+  .government-footer {
+    padding: 15px;
+  }
+
+  .government-footer div {
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .government-emblem {
+    width: 48px;
+    height: 48px;
+
+    padding: 5px;
+  }
+
+}
+
+/* =========================================
+   GOVERNMENT AUTHORITY SUCCESS ALERT
+========================================= */
+
+.government-alert-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(18, 63, 107, 0.48);
+
+  backdrop-filter: blur(5px);
+
+  z-index: 9999;
+}
+
+
+/* =========================================
+   ALERT CARD
+========================================= */
+
+.government-alert {
+  width: 100%;
+  max-width: 460px;
+
+  padding: 34px 32px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #d4e2ee;
+
+  border-top: 5px solid #287bc7;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 20px 55px rgba(18, 63, 107, 0.22);
+
+  animation: governmentAlertShow 0.25s ease;
+}
+
+
+/* =========================================
+   ALERT ICON
+========================================= */
+
+.government-alert-icon {
+  width: 76px;
+  height: 76px;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 38px;
+
+  background: #e7f1fa;
+
+  border: 2px solid #c5dced;
+
+  border-radius: 50%;
+}
+
+
+/* =========================================
+   ALERT LABEL
+========================================= */
+
+.government-alert-label {
+  margin-bottom: 10px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  color: #6c8297;
+}
+
+
+/* =========================================
+   ALERT TITLE
+========================================= */
+
+.government-alert h2 {
+  margin: 0 0 12px;
+
+  font-size: 24px;
+
+  line-height: 1.3;
+
+  color: #123f6b;
+}
+
+
+/* =========================================
+   ALERT MESSAGE
+========================================= */
+
+.government-alert p {
+  margin: 0 auto 25px;
+
+  max-width: 380px;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+
+  color: #63798d;
+}
+
+
+/* =========================================
+   ALERT BUTTON
+========================================= */
+
+.government-alert-btn {
+  width: 100%;
+
+  height: 48px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #287bc7;
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.government-alert-btn:hover {
+  background: #1f69ad;
+}
+
+.government-alert-btn:active {
+  transform: translateY(1px);
+}
+
+
+/* =========================================
+   ALERT ANIMATION
+========================================= */
+
+@keyframes governmentAlertShow {
+
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+}
+
+
+/* =========================================
+   MOBILE ALERT
+========================================= */
+
+@media (max-width: 500px) {
+
+  .government-alert {
+    padding: 30px 22px;
+  }
+
+  .government-alert-icon {
+    width: 68px;
+    height: 68px;
+
+    font-size: 34px;
+  }
+
+  .government-alert h2 {
+    font-size: 21px;
+  }
+
+  .government-alert p {
+    font-size: 14px;
+  }
+
+}
+
+/* =================================
+   City Search
+================================= */
+
+.city-search-container {
+    position: relative;
+    width: 100%;
+}
+
+.city-search-container input {
+    width: 100%;
+    height: 46px;
+    padding: 0 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+    color: #222222;
+    background: #ffffff;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.city-search-container input:focus {
+    border-color: #2b78c5;
+    box-shadow: 0 0 0 3px rgba(43, 120, 197, 0.12);
+}
+
+
+/* =================================
+   City Suggestions
+================================= */
+
+.city-suggestions {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+
+    max-height: 220px;
+    overflow-y: auto;
+
+    background: #ffffff;
+
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+
+    z-index: 1000;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =================================
+   Single City
+================================= */
+
+.city-suggestion {
+    padding: 12px 14px;
+
+    font-size: 15px;
+
+    color: #222222;
+
+    cursor: pointer;
+
+    border-bottom: 1px solid #f1f1f1;
+
+    transition: 0.15s ease;
+}
+
+.city-suggestion:last-child {
+    border-bottom: none;
+}
+
+.city-suggestion:hover {
+    background: #f1f5f9;
+}
+
+
+/* =================================
+   No City
+================================= */
+
+.no-city {
+    padding: 12px 14px;
+
+    font-size: 14px;
+
+    color: #777777;
+}
